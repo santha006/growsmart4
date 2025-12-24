@@ -1,0 +1,242 @@
+/** @import must precede all other statements */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /**
+   * Tailwind CSS theme for Agricultural Advisory App
+   * Color palette: Calm, trustworthy, earth tones for farmers
+   * All colors expressed as HSL values for Tailwind integration
+  */
+  :root {
+    /* Primary backgrounds and text */
+    --background: 48 100% 98%;
+    --foreground: 20 25% 20%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 20 25% 20%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 20 25% 20%;
+
+    /* Green (growth, agriculture) */
+    --primary: 156 71% 51%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Warm earth brown */
+    --secondary: 28 89% 52%;
+    --secondary-foreground: 0 0% 100%;
+
+    /* Soft golden/amber */
+    --muted: 48 100% 88%;
+    --muted-foreground: 20 20% 40%;
+
+    /* Accent - warm harvest orange */
+    --accent: 31 95% 58%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 48 85% 92%;
+    --input: 48 100% 96%;
+    --ring: 156 71% 51%;
+
+    --radius: 1.5rem;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 20 25% 25%;
+    --sidebar-primary: 156 71% 51%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 31 95% 58%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 48 85% 92%;
+    --sidebar-ring: 156 71% 51%;
+
+    /* Agricultural color scales */
+    /* Growth green */
+    --growth-50: 156 95% 95%;
+    --growth-100: 156 90% 90%;
+    --growth-200: 156 85% 80%;
+    --growth-300: 156 75% 70%;
+    --growth-400: 156 72% 60%;
+    --growth-500: 156 71% 51%;
+    --growth-600: 156 75% 42%;
+    --growth-700: 156 80% 35%;
+    --growth-800: 156 85% 28%;
+    --growth-900: 156 90% 20%;
+
+    /* Earth brown */
+    --earth-50: 28 100% 96%;
+    --earth-100: 28 95% 91%;
+    --earth-200: 28 90% 82%;
+    --earth-300: 28 88% 70%;
+    --earth-400: 28 89% 58%;
+    --earth-500: 28 89% 52%;
+    --earth-600: 28 90% 42%;
+    --earth-700: 28 92% 35%;
+    --earth-800: 28 95% 28%;
+    --earth-900: 28 98% 20%;
+
+    /* Harvest gold/orange */
+    --harvest-50: 31 100% 96%;
+    --harvest-100: 31 96% 91%;
+    --harvest-200: 31 94% 82%;
+    --harvest-300: 31 93% 70%;
+    --harvest-400: 31 95% 62%;
+    --harvest-500: 31 95% 58%;
+    --harvest-600: 31 96% 48%;
+    --harvest-700: 31 97% 40%;
+    --harvest-800: 31 98% 32%;
+    --harvest-900: 31 99% 22%;
+
+    /* Sky blue */
+    --sky-50: 206 100% 97%;
+    --sky-100: 206 95% 94%;
+    --sky-200: 206 90% 88%;
+    --sky-300: 206 85% 80%;
+    --sky-400: 206 80% 70%;
+    --sky-500: 206 75% 60%;
+    --sky-600: 206 70% 50%;
+    --sky-700: 206 75% 42%;
+    --sky-800: 206 80% 35%;
+    --sky-900: 206 90% 25%;
+  }
+
+  .dark {
+    --background: 20 15% 12%;
+    --foreground: 48 40% 90%;
+
+    --card: 20 20% 18%;
+    --card-foreground: 48 40% 90%;
+
+    --popover: 20 20% 18%;
+    --popover-foreground: 48 40% 90%;
+
+    --primary: 156 71% 55%;
+    --primary-foreground: 20 15% 12%;
+
+    --secondary: 31 95% 60%;
+    --secondary-foreground: 20 15% 12%;
+
+    --muted: 20 20% 35%;
+    --muted-foreground: 48 40% 75%;
+
+    --accent: 31 95% 62%;
+    --accent-foreground: 20 15% 12%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 20 20% 25%;
+    --input: 20 20% 22%;
+    --ring: 156 71% 55%;
+
+    --sidebar-background: 20 15% 12%;
+    --sidebar-foreground: 48 40% 90%;
+    --sidebar-primary: 156 71% 55%;
+    --sidebar-primary-foreground: 20 15% 12%;
+    --sidebar-accent: 31 95% 62%;
+    --sidebar-accent-foreground: 20 15% 12%;
+    --sidebar-border: 20 20% 25%;
+    --sidebar-ring: 156 71% 55%;
+
+    --growth-50: 156 60% 18%;
+    --growth-100: 156 65% 22%;
+    --growth-200: 156 68% 28%;
+    --growth-300: 156 70% 35%;
+    --growth-400: 156 72% 42%;
+    --growth-500: 156 71% 51%;
+    --growth-600: 156 70% 58%;
+    --growth-700: 156 75% 65%;
+    --growth-800: 156 80% 72%;
+    --growth-900: 156 90% 85%;
+
+    --earth-50: 28 60% 18%;
+    --earth-100: 28 65% 22%;
+    --earth-200: 28 68% 28%;
+    --earth-300: 28 70% 35%;
+    --earth-400: 28 85% 42%;
+    --earth-500: 28 89% 52%;
+    --earth-600: 28 90% 58%;
+    --earth-700: 28 92% 65%;
+    --earth-800: 28 94% 72%;
+    --earth-900: 28 98% 85%;
+
+    --harvest-50: 31 60% 18%;
+    --harvest-100: 31 65% 22%;
+    --harvest-200: 31 68% 28%;
+    --harvest-300: 31 70% 35%;
+    --harvest-400: 31 85% 45%;
+    --harvest-500: 31 95% 58%;
+    --harvest-600: 31 96% 65%;
+    --harvest-700: 31 97% 72%;
+    --harvest-800: 31 98% 78%;
+    --harvest-900: 31 99% 88%;
+
+    --sky-50: 206 60% 18%;
+    --sky-100: 206 65% 22%;
+    --sky-200: 206 68% 28%;
+    --sky-300: 206 70% 35%;
+    --sky-400: 206 75% 45%;
+    --sky-500: 206 75% 60%;
+    --sky-600: 206 70% 68%;
+    --sky-700: 206 75% 75%;
+    --sky-800: 206 80% 82%;
+    --sky-900: 206 90% 90%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  :where(p, span, li, h1, h2, h3, h4, h5, h6, a, button, label, td, th) {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+
+  pre,
+  code {
+    overflow-x: auto;
+    white-space: pre;
+    font-family: "Courier New", monospace;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+  }
+}
+
+@layer components {
+  .feed-card {
+    @apply relative overflow-hidden rounded-3xl bg-card shadow-lg transition-all duration-300 hover:shadow-xl;
+  }
+
+  .mic-button {
+    @apply relative flex h-20 w-20 items-center justify-center rounded-full bg-gradient-to-br from-growth-500 to-growth-600 shadow-lg transition-all duration-300 hover:shadow-xl active:scale-95;
+  }
+
+  .waveform-bar {
+    @apply mx-1 h-2 w-1 rounded-full bg-growth-500 animate-waveform;
+  }
+
+  .badge-small {
+    @apply inline-flex items-center rounded-full bg-harvest-100 px-3 py-1 text-sm font-semibold text-harvest-700;
+  }
+}
